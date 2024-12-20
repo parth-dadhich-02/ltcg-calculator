@@ -1,0 +1,41 @@
+spring:
+  application:
+    name: ltcg-calculator
+  main:
+    allow-bean-definition-overriding: true
+  datasource:
+    url: jdbc:postgresql://localhost:5432/ltcg_calculator
+    username: admin
+    password: password
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    hibernate:
+      ddl-auto: update  # Options: validate | update | create | create-drop
+    show-sql: true      # Enable to see SQL queries in the logs
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+
+  sql:
+    init:
+      mode: always
+
+
+logging:
+  level:
+    root: ERROR
+
+zerodha:
+  url: https://console.zerodha.com/api/reports/tradebook
+  cookie: _pk_id.4.7abd=173856e795156877.1728550906.; signup_csrftoken=a3ZDtzrgSs0Wz78g9vtF5x5tbvaNqAzKPBxZhG22SYYTTORWWbtGjit1dxn5LFpt; _cfuvid=hZQxXfpPHw2ou_4UF2zoMcrn.1w9yblkcVWJu9hDaRI-1734686065138-0.0.1.1-604800000; _pk_ref.4.7abd=%5B%22%22%2C%22%22%2C1734693968%2C%22https%3A%2F%2Fkite.zerodha.com%2F%22%5D; _pk_ses.4.7abd=1; public_token=7ucfGAFsNORiCS7kLzvm3NSh6zI95N4f; session=9FSiLJZlre5gfuNQ7BszKXD3t6jIWVmY; __cf_bm=9mXAKv_Msn5VPRNf1FbNEfk3WYOg5h5lUHUiJgc0a2A-1734696369-1.0.1.1-abTSCKtfXkEIGygapxYV2Kn1C77OI5x3lV0uo0f0mX.MrYVdY1xuwELEWkWEW4RqwyfvJvMGgLw59DrDV8xO5A
+  x-csrftoken: 7ucfGAFsNORiCS7kLzvm3NSh6zI95N4f
+  taxP&LUrl: https://console.zerodha.com/api/reports/taxpnl
+
+kuvera:
+  url: https://mf.captnemo.in/kuvera/
+
+tax:
+  ltcgLimit: 125000
+
