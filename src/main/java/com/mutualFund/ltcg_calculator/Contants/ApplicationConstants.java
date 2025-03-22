@@ -14,4 +14,11 @@ public class ApplicationConstants {
         DateTimeFormatter formatter = DateTimeFormatter.ofPattern("yyyy-MM-dd"); // Adjust format as needed
         return LocalDate.parse(passedDate, formatter);
     }
+
+    public static String getDateFromLocalDate(LocalDate localDate) {
+        DateTimeFormatter formatter = DateTimeFormatter.ofPattern("yyyy-MM-dd"); // Adjust format as needed
+        return localDate.format(formatter);
+    }
+
+
 }

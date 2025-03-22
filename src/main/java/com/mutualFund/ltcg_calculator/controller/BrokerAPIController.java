@@ -28,7 +28,7 @@ public class BrokerAPIController {
     @ResponseStatus(HttpStatus.OK)
     public LtcgTaxResponse getMFDetails(@RequestHeader(required = false) Map<String, String> headers)  throws IOException {
         System.out.println(headers.get("fromdate"));
-        LtcgTaxResponse responseBody = brokerAPIService.fetchReportDetails(headers.get("fromdate"), headers.get("todate"));
+        LtcgTaxResponse responseBody = brokerAPIService.fetchReportDetails(headers.get("fromdate"));
 //        responseBody.stream().map(Result::getIsin).collect().t
 //        calculateNav.getCurrentNavDetails(responseBody)
         return responseBody;

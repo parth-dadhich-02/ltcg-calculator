@@ -9,5 +9,5 @@ import java.io.IOException;
 import java.util.List;
 
 public interface BrokerAPIService {
-    public LtcgTaxResponse fetchReportDetails(String fromDate, String toDate) throws IOException;
+    public LtcgTaxResponse fetchReportDetails(String fromDate) throws IOException;
 }

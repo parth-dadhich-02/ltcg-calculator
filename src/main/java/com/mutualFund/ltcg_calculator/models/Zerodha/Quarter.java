@@ -11,19 +11,21 @@ public enum Quarter {
 
 
     public static FYDetails getCurrentQuarterAndFY() {
-        LocalDate currentdate = LocalDate.now();
+        LocalDate currentDate = LocalDate.now();
         Year currentYear = Year.now();
-        Year nextYear = currentYear.plusYears(1);
-        String fy = currentYear + "_" + nextYear;
 
-        Month currentMonth = currentdate.getMonth();
+        Year previousYear = currentYear.minusYears(1);
+        Year nextYear = currentYear.plusYears(1);
+        Month currentMonth = currentDate.getMonth();
+
+        String fy = (currentMonth.getValue() <= 3) ? previousYear + "_" + currentYear : currentYear + "_" + nextYear;
 
         Quarter[] monthToQuarter = {Q4, Q4, Q4, Q1, Q1, Q1, Q2, Q2, Q2, Q3, Q3, Q3};
 
         Quarter currentQuarter = monthToQuarter[currentMonth.getValue() - 1];
 
 
-        System.out.println("Current date: "+currentdate + " Month: " + currentMonth
+        System.out.println("Current date: "+currentDate + " Month: " + currentMonth
                 + " currentQuarter " + currentQuarter + " fy: " + fy) ;
         return FYDetails.builder().quarter(currentQuarter).fy(fy).build();
     }

@@ -17,6 +17,7 @@ import java.util.concurrent.atomic.AtomicReference;
 import java.util.function.Predicate;
 import java.util.stream.Collectors;
 
+import static com.mutualFund.ltcg_calculator.Contants.ApplicationConstants.getDateFromLocalDate;
 import static com.mutualFund.ltcg_calculator.Contants.ApplicationConstants.getDateFromString;
 import static java.util.stream.Collectors.groupingBy;
 
@@ -39,7 +40,10 @@ public class ZerodhaAPIService implements BrokerAPIService {
 
 
     @Override
-    public LtcgTaxResponse fetchReportDetails(String fromDate, String toDate) throws IOException {
+    public LtcgTaxResponse fetchReportDetails(String fromDate) throws IOException {
+
+        LocalDate currentDate = LocalDate.now();
+        String toDate = getDateFromLocalDate(currentDate);
 
         ZerodhaAPIResponse response  = endpointServiceRetry.callZerodhaAPI(fromDate, toDate, 1);
         int totalPages = response.getData().getPagination().getTotal_pages();
