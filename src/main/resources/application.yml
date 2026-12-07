@@ -29,8 +29,8 @@ logging:
 
 zerodha:
   url: https://console.zerodha.com/api/reports/tradebook
-  cookie: _pk_id.4.7abd=173856e795156877.1728550906.; signup_csrftoken=a3ZDtzrgSs0Wz78g9vtF5x5tbvaNqAzKPBxZhG22SYYTTORWWbtGjit1dxn5LFpt; session=K5oDcCRVa1vKqMpsbBUgfdmrtLP5Gua4; _pk_ref.4.7abd=%5B%22%22%2C%22%22%2C1741412772%2C%22https%3A%2F%2Fkite.zerodha.com%2F%22%5D; _cfuvid=gZwRtzcfDelN5lQLy1uAKahx1ZaruHubRateJhekuNg-1742646573312-0.0.1.1-604800000; __cf_bm=ddPpr0A7s8K.NpZl4r6.ZUuzxOfh7HRbYvxr1KLTryQ-1742668166-1.0.1.1-q2y8P8M9TnSwtBZ7E1z1TveXkITKkFAR.kxMp1E..mD8IuTrCWivNzaJ7oTeJHQGWV20N8nnrGleGHOLBt1s2g4YitpUBqCafRySAy2tB80; public_token=MQhjYepNtog6UVFLisRasOY5c5Z2y2VG; AWSALB=lpui6sdiKGZvmB9Lx/FXfweJN9YlbP28n5DN8kU9OQQA31tUB5X+rc/RqM23cxl6xYBfBMALNbO8mZYqOcSNEa7PWpKw8nfJ8GVDcXwRLAG+LZd+nJDBG4+p9crm; AWSALBCORS=lpui6sdiKGZvmB9Lx/FXfweJN9YlbP28n5DN8kU9OQQA31tUB5X+rc/RqM23cxl6xYBfBMALNbO8mZYqOcSNEa7PWpKw8nfJ8GVDcXwRLAG+LZd+nJDBG4+p9crm
-  x-csrftoken: MQhjYepNtog6UVFLisRasOY5c5Z2y2VG
+  cookie: --
+  x-csrftoken: --
   taxP&LUrl: https://console.zerodha.com/api/reports/taxpnl
 
 kuvera:
